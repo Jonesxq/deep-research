@@ -1,0 +1,81 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+eggs/
+*.whl
+.eggs/
+*.manifest
+*.spec
+
+# === Virtual environments ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Environment variables ===
+.env
+.env.local
+.env.*.local
+
+# === IDE ===
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# === Node.js (frontend) ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+front/agent_front/dist/
+front/agent_front/dist-ssr/
+front/agent_front/*.local
+front/agent_front/.eslintcache
+front/agent_front/*.tsbuildinfo
+front/agent_front/__screenshots__/
+
+# === Logs ===
+logs/
+*.log
+
+# === Output ===
+output/
+
+# === Database ===
+*.db
+*.sqlite
+*.sqlite3
+
+# === Cache ===
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Docker ===
+docker-compose.override.yml
+
+# === Coverage ===
+.coverage
+htmlcov/
+coverage/
+coverage.xml
